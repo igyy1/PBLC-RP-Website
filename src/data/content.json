@@ -1,0 +1,1053 @@
+{
+  "site": {
+    "tagline": "A community built on professional roleplay.",
+    "heroText": "An Emergency Response: Liberty County community for people who take the scene seriously, with organised departments, accountable staff and one set of regulations for every rank.",
+    "footerText": "Questions, tickets and applications all start in our Discord server.",
+    "year": 2026,
+    "url": "",
+    "logo": "logo",
+    "links": {
+      "discord": "https://discord.gg/qyA2uhaP5",
+      "roblox": "https://www.roblox.com/communities/53825281/PBLC-RP-community#!/about",
+      "regulationsChannel": "https://discord.com/channels/1349799965676929299/1400404335850033162",
+      "codeOfConduct": "https://docs.google.com/document/d/1v0LaTtYYog7chI2zgSxOvDvBj8JsLfgoTc3B7aEF8Lk/edit?usp=sharing"
+    }
+  },
+  "members": {
+    "show": true,
+    "goal": 8000,
+    "lastKnown": 7106
+  },
+  "hero": [
+    {
+      "image": "patrol",
+      "alt": "Police car at night with its red and blue light bar on, a utility vehicle behind it",
+      "focus": {
+        "x": 50,
+        "y": 42
+      },
+      "mobileFocus": {
+        "x": 30,
+        "y": 50
+      },
+      "pan": "in"
+    },
+    {
+      "image": "engine",
+      "alt": "Fire engine moving through an intersection at night with headlights on",
+      "focus": {
+        "x": 50,
+        "y": 45
+      },
+      "mobileFocus": {
+        "x": 30,
+        "y": 50
+      },
+      "pan": "left"
+    },
+    {
+      "image": "intersection",
+      "alt": "Dark pickup truck passing a stone building at a daytime intersection",
+      "focus": {
+        "x": 50,
+        "y": 50
+      },
+      "mobileFocus": {
+        "x": 40,
+        "y": 50
+      },
+      "pan": "right"
+    },
+    {
+      "image": "nightroad",
+      "alt": "White and black staff team vehicle driving a tree-lined road at night",
+      "focus": {
+        "x": 50,
+        "y": 40
+      },
+      "mobileFocus": {
+        "x": 45,
+        "y": 45
+      },
+      "pan": "out"
+    }
+  ],
+  "about": {
+    "title": "Realistic roleplay, organised well enough to hold together.",
+    "image": "intersection",
+    "imageAlt": "Stone building and traffic lights on Liberty Avenue",
+    "imageFocus": {
+      "x": 73,
+      "y": 55
+    },
+    "lead": "PBLC:RP is a Roblox community built around Emergency Response: Liberty County. Members patrol, respond, investigate and live as civilians in the same server, and each scene depends on everyone playing it straight.",
+    "points": [
+      {
+        "title": "How we roleplay",
+        "text": "Actions have realistic outcomes. Force, pursuit and damage all need a reason inside the story, and a character who dies does not walk back into the same scene.",
+        "linkLabel": "Read the in-game regulations",
+        "link": "/rules#in-game"
+      },
+      {
+        "title": "How it is organised",
+        "text": "Three departments, each with its own representative and Discord server. Behind them, seven internal teams handle partnerships, moderation, media, development, design, department oversight and staff conduct.",
+        "linkLabel": "",
+        "link": ""
+      },
+      {
+        "title": "What we value",
+        "text": "Respect for other people, realism in the scene and fairness from staff. Concerns about a staff member go to a committee whose job is to investigate them.",
+        "linkLabel": "",
+        "link": ""
+      }
+    ],
+    "stepsTitle": "What to expect as a new member",
+    "steps": [
+      {
+        "title": "Join the Discord server",
+        "text": "Announcements, support tickets and applications all run from there.",
+        "linkLabel": "Accept the invitation",
+        "link": "https://discord.gg/qyA2uhaP5"
+      },
+      {
+        "title": "Read the regulations",
+        "text": "One set covers Discord, another covers the game. Some vehicles, weapons and teams are reserved for whitelisted members.",
+        "linkLabel": "Open the regulations",
+        "link": "/rules"
+      },
+      {
+        "title": "Find where you fit",
+        "text": "Speak to a department, or apply to the staff team or an internal team that is recruiting.",
+        "linkLabel": "See what is open",
+        "link": "/applications"
+      }
+    ],
+    "statement": "Every role matters. Play yours well."
+  },
+  "join": {
+    "title": "Your first shift starts in Discord.",
+    "text": "Join the server, read the regulations and introduce yourself. The community is open to anyone aged 13 or over.",
+    "image": "nightroad"
+  },
+  "pages": {
+    "server": "What the server is built around, and the latest news from inside it.",
+    "departments": "Three departments operate within PBLC:RP. Each has its own representative, and its own Discord server for questions and recruitment.",
+    "teams": "Seven internal teams keep the community running. This directory sets out what each one does, who leads it and whether it is recruiting.",
+    "media": "Screenshots and video from the community. Items marked as placeholders will be replaced as members submit their own.",
+    "rules": "The complete regulations for Discord and for the game, with the list of restricted items. They apply to every member, whatever their rank.",
+    "applications": "Apply to the staff team, find an internal team that is recruiting, or speak to a department.",
+    "contact": "Everything runs through Discord. Pick the subject that matches yours to see which ticket to open or who to message."
+  },
+  "server": {
+    "title": "What the server focuses on",
+    "focuses": [
+      {
+        "id": "president",
+        "title": "President",
+        "text": "Scenes built around the presidency, from motorcades and public appearances to the protection that surrounds them.",
+        "image": "podium",
+        "imageAlt": "Illustration of a lectern between two flags"
+      },
+      {
+        "id": "border",
+        "title": "Border",
+        "text": "Checkpoints, inspections and patrols along the border, for the people guarding it and the people crossing it.",
+        "image": "checkpoint",
+        "imageAlt": "Illustration of a border checkpoint at night"
+      },
+      {
+        "id": "lockdown",
+        "title": "Lockdown",
+        "text": "High-alert scenes in which areas are sealed off and movement is controlled.",
+        "image": "lockdown",
+        "imageAlt": "Illustration of a sealed shutter with a padlock"
+      },
+      {
+        "id": "car-meet",
+        "title": "Car meet",
+        "text": "Civilian gatherings where people bring their cars, park up and talk.",
+        "image": "carmeet",
+        "imageAlt": "Illustration of cars parked in a row at night"
+      }
+    ]
+  },
+  "departments": [
+    {
+      "id": "fps",
+      "name": "PBLC: Federal Protective Services",
+      "abbreviation": "PBLC:FPS",
+      "description": "Currently a work in progress. Further information will be published when available.",
+      "representative": "@FS | ea2kJJ",
+      "discord": "https://discord.gg/qb73RGp2t8",
+      "image": "portico",
+      "recruitment": "Recruitment details have not been published. Ask in the department’s Discord server.",
+      "divisions": [],
+      "theme": "navy"
+    },
+    {
+      "id": "usmc",
+      "name": "United States Marine Corps",
+      "abbreviation": "USMC",
+      "description": "The United States Marine Corps is a fighting force which deals with the prevention of domestic threats and invasions of the United States.",
+      "representative": "@Chunkz171",
+      "discord": "https://discord.gg/dQz9Jczp5",
+      "image": "coast",
+      "recruitment": "Recruitment details have not been published. Ask in the department’s Discord server.",
+      "divisions": [
+        {
+          "name": "1st Marine Division",
+          "description": "The primary fighting force specialising in amphibious warfare."
+        },
+        {
+          "name": "Military Police",
+          "description": "Responsible for maintaining peace, order and discipline within its operational environment."
+        }
+      ],
+      "theme": "red"
+    },
+    {
+      "id": "dhs",
+      "name": "Department of Homeland Security",
+      "abbreviation": "DHS",
+      "description": "Further departmental information is currently unavailable.",
+      "representative": "@JohnDD2013",
+      "discord": "https://discord.gg/Qqp5fzcZY",
+      "image": "cityplan",
+      "recruitment": "Recruitment details have not been published. Ask in the department’s Discord server.",
+      "divisions": [],
+      "theme": "silver"
+    }
+  ],
+  "iic": {
+    "id": "iic",
+    "name": "Internal Intelligence Committee",
+    "short": "IIC",
+    "slogan": "Rank does not put anyone above the rules.",
+    "description": "Have you seen a staff member abuse their authority, play favourites or break staff regulations? The Internal Intelligence Committee is here to investigate.",
+    "promise": "Concerns are taken seriously and handled fairly. Personal feelings, grudges and connections have no place in an investigation.",
+    "cases": [
+      "Staff misconduct",
+      "Abuse of power",
+      "Favouritism",
+      "Corruption",
+      "Bias",
+      "Other inappropriate behaviour"
+    ],
+    "standards": [
+      "Equal",
+      "Fair",
+      "Documented",
+      "Confidential"
+    ],
+    "leadership": [
+      {
+        "name": "Luna_Sakoda",
+        "role": "Director",
+        "appointed": true
+      },
+      {
+        "name": "To be appointed",
+        "role": "Deputy Director",
+        "appointed": false
+      }
+    ],
+    "membership": "10 members, including leadership",
+    "contact": "Send a private message to Luna_Sakoda.",
+    "contactUsername": "Luna_Sakoda"
+  },
+  "teams": [
+    {
+      "id": "partnership",
+      "name": "Partnership Team",
+      "short": "Partnership",
+      "summary": "Finds, reviews and manages community partnerships.",
+      "description": "The team responsible for PBLC:RP partnerships, from the first search through to managing the ones already in place.",
+      "responsibilities": [
+        "Establishing partnerships",
+        "Searching for potential partners",
+        "Analysing and reviewing partnership offers",
+        "Finalising partnerships",
+        "Managing existing partnerships"
+      ],
+      "requirements": [],
+      "leadership": [],
+      "status": "unknown",
+      "action": {
+        "kind": "ticket",
+        "label": "Open a Management Ticket",
+        "href": ""
+      }
+    },
+    {
+      "id": "department-overseer",
+      "name": "Department Overseer Team",
+      "short": "Overseer",
+      "summary": "Oversees whitelisted servers, members and new team requests.",
+      "description": "The team that oversees whitelisted servers and their members, and handles requests for new whitelisted teams.",
+      "responsibilities": [
+        "Oversees whitelisted servers",
+        "Oversees whitelisted members",
+        "Handles new whitelisted team requests"
+      ],
+      "requirements": [
+        "Must be a member of the Staff Team",
+        "Must hold Executive Officer rank",
+        "Exceptions may be considered down to Trial Management"
+      ],
+      "leadership": [],
+      "status": "closed",
+      "action": {
+        "kind": "form",
+        "label": "View application form",
+        "href": "https://melonly.xyz/forms/7406797570351042560"
+      }
+    },
+    {
+      "id": "department-moderation",
+      "name": "Department Moderation Team",
+      "short": "Moderation",
+      "summary": "Moderates whitelisted servers and handles department reports.",
+      "description": "The team that moderates whitelisted servers and members, and deals with reports about whitelisted departments.",
+      "responsibilities": [
+        "Moderates whitelisted servers",
+        "Moderates whitelisted members",
+        "Handles whitelisted department reports"
+      ],
+      "requirements": [
+        "Must be a member of the Staff Team",
+        "Must hold Senior Admin rank"
+      ],
+      "leadership": [],
+      "status": "open",
+      "action": {
+        "kind": "form",
+        "label": "Apply to the team",
+        "href": "https://melonly.xyz/forms/7445855509766213632"
+      }
+    },
+    {
+      "id": "media",
+      "name": "Media Team",
+      "short": "Media",
+      "summary": "Photography, videography, news and community media.",
+      "description": "The team that photographs, films and writes about the community.",
+      "responsibilities": [
+        "Photography",
+        "Videography",
+        "News articles",
+        "Community media production"
+      ],
+      "requirements": [],
+      "leadership": [],
+      "status": "open",
+      "action": {
+        "kind": "ticket",
+        "label": "Open a Management Ticket",
+        "href": ""
+      }
+    },
+    {
+      "id": "developer",
+      "name": "Developer Team",
+      "short": "Developer",
+      "summary": "Builds Discord applications, embeds and commands.",
+      "description": "The team behind the community’s Discord tooling.",
+      "responsibilities": [
+        "Discord applications",
+        "Discord embeds",
+        "Discord commands"
+      ],
+      "requirements": [],
+      "leadership": [
+        {
+          "name": "mooobli",
+          "role": "Team Lead",
+          "appointed": true
+        }
+      ],
+      "status": "closed",
+      "action": {
+        "kind": "ticket",
+        "label": "Open a Management Ticket",
+        "href": ""
+      }
+    },
+    {
+      "id": "design",
+      "name": "Design Team",
+      "short": "Design",
+      "summary": "Liveries, ELS, uniforms, map layouts and graphics.",
+      "description": "The team that designs the assets seen in the server and around the community.",
+      "responsibilities": [
+        "Livery assets",
+        "ELS",
+        "Uniform assets",
+        "Map layouts",
+        "Graphical assets"
+      ],
+      "requirements": [],
+      "leadership": [],
+      "status": "open",
+      "action": {
+        "kind": "form",
+        "label": "Apply to the team",
+        "href": "https://melon.ly/form/7508933925020897280"
+      }
+    }
+  ],
+  "staffApplication": {
+    "title": "Join the PBLC:RP Staff Team",
+    "introduction": "Thank you for showing interest in joining the PBLC:RP Staff Team! Before submitting your application, please review the requirements.",
+    "status": "open",
+    "href": "https://melonly.xyz/forms/7489182333526872064",
+    "requirements": [
+      {
+        "text": "You must provide truthful and detailed information.",
+        "linkLabel": "",
+        "link": ""
+      },
+      {
+        "text": "You must be at least 13 years old.",
+        "linkLabel": "",
+        "link": ""
+      },
+      {
+        "text": "You must have no more than five active moderation records on your account. If banned, you may not apply.",
+        "linkLabel": "",
+        "link": ""
+      },
+      {
+        "text": "You must be a member of the official PBLC:RP Roblox Community:",
+        "linkLabel": "PBLC:RP on Roblox",
+        "link": "https://www.roblox.com/communities/53825281/PBLC-RP-community#!/about"
+      },
+      {
+        "text": "You must have good communication skills and use proper spelling, punctuation and grammar.",
+        "linkLabel": "",
+        "link": ""
+      },
+      {
+        "text": "AI-generated answers or other forms of assistance in applications are strictly prohibited and will result in an immediate blacklist from future staff applications.",
+        "linkLabel": "",
+        "link": ""
+      }
+    ],
+    "additional": [
+      {
+        "title": "Fast passes and transfers",
+        "text": "For fast passes or transfers, open a Management Ticket in the assistance channel."
+      },
+      {
+        "title": "Problems applying",
+        "text": "If you experience problems applying, open a support ticket. Do not open tickets requesting that applications be read."
+      },
+      {
+        "title": "Waiting on a reply",
+        "text": "If an application has not been read within two days, you may open a ticket."
+      }
+    ]
+  },
+  "regulations": [
+    {
+      "id": "discord",
+      "title": "Discord Regulations",
+      "shortTitle": "Discord",
+      "introduction": [
+        "Welcome to our community! We’re excited to have you here. To make sure everyone has a safe, fun and positive experience, we ask that you follow these rules.",
+        "Not following them may result in moderation actions, such as warnings, mutes or bans, depending on the situation."
+      ],
+      "rules": [
+        {
+          "id": "be-respectful",
+          "number": 1,
+          "title": "Be Respectful",
+          "text": "Treat everyone with kindness and respect. No bullying, harassment, hate speech or personal attacks. Friendly debates are fine, but insults, sarcasm meant to hurt or targeting someone personally will not be tolerated."
+        },
+        {
+          "id": "nsfw",
+          "number": 2,
+          "title": "NSFW",
+          "text": "This community is for 13+ only. Do not share NSFW, gore or illegal content. Keep discussions and media appropriate."
+        },
+        {
+          "id": "spamming",
+          "number": 3,
+          "title": "Spamming",
+          "text": "Avoid flooding the chat with repeated messages, emojis or excessive reactions."
+        },
+        {
+          "id": "self-promotion",
+          "number": 4,
+          "title": "Self-Promotion",
+          "text": "Do not advertise your server, social media accounts or personal projects. Unsolicited promotion is prohibited."
+        },
+        {
+          "id": "privacy",
+          "number": 5,
+          "title": "Privacy",
+          "text": "Do not share anyone’s personal information, real names, addresses, social media accounts or private conversations without explicit permission."
+        },
+        {
+          "id": "channels",
+          "number": 6,
+          "title": "Channels",
+          "text": "Each channel has a specific purpose. Post in the correct channels to keep things organised."
+        },
+        {
+          "id": "staff",
+          "number": 7,
+          "title": "Staff",
+          "text": "Moderators and Administrators are here to help the community. Follow their instructions and guidance. If you disagree, handle it respectfully or discuss it privately."
+        },
+        {
+          "id": "hatred",
+          "number": 8,
+          "title": "Hatred",
+          "text": "Discrimination or offensive remarks based on race, gender, religion, sexual orientation, disability or any identity will not be tolerated."
+        },
+        {
+          "id": "bots",
+          "number": 9,
+          "title": "Bots",
+          "text": "Only use bot commands, server tools or special features in designated channels."
+        },
+        {
+          "id": "follow-tos",
+          "number": 10,
+          "title": "Follow ToS",
+          "text": "Always follow Discord’s official Terms of Service. Any violation will result in a permanent ban from PBLC."
+        }
+      ]
+    },
+    {
+      "id": "in-game",
+      "title": "In-Game Regulations",
+      "shortTitle": "In-game",
+      "introduction": [
+        "These are the In-Game Regulations for PBLC so that everyone can have a nice experience.",
+        "These regulations should be followed at all times while interacting within our ER:LC server. Failure to do so will result in moderation from a staff member."
+      ],
+      "rules": [
+        {
+          "id": "vdm",
+          "number": 1,
+          "title": "VDM (Vehicle Deathmatch)",
+          "text": "Refrain from damaging other players’ vehicles unless justified within roleplay."
+        },
+        {
+          "id": "rdm",
+          "number": 2,
+          "title": "RDM (Random Deathmatch)",
+          "text": "Do not kill or attack players without roleplay justification."
+        },
+        {
+          "id": "nitrp",
+          "number": 3,
+          "title": "NITRP (No Intent To Roleplay)",
+          "text": "Refrain from failing to participate in roleplay. This affects the server and delays roleplay for everyone."
+        },
+        {
+          "id": "frp",
+          "number": 4,
+          "title": "FRP (Fail Roleplay)",
+          "text": "Refrain from ignoring realistic outcomes of roleplay. All actions should be realistic and appropriate."
+        },
+        {
+          "id": "ltap",
+          "number": 5,
+          "title": "LTAP (Leaving to Avoid Punishment)",
+          "text": "Refrain from leaving the game if you are in a Mod Scene. Doing so will result in a permanent ban from PBLC."
+        },
+        {
+          "id": "rtap",
+          "number": 6,
+          "title": "RTAP (Resetting to Avoid Punishment)",
+          "text": "Intentionally respawning whilst involved in a Mod Scene is forbidden and will result in punishment."
+        },
+        {
+          "id": "safezones",
+          "number": 7,
+          "title": "Safezones",
+          "text": "Refrain from engaging in roleplay activities in these safezones:",
+          "items": [
+            "Police Department",
+            "Civilian Spawn",
+            "Fire Department",
+            "Department of Transportation",
+            "Sheriff’s Office"
+          ]
+        },
+        {
+          "id": "nlr",
+          "number": 8,
+          "title": "NLR (New Life Rule)",
+          "text": "If you die during a roleplay, you must not return as your old character. You must also refrain from returning to that roleplay for five minutes."
+        },
+        {
+          "id": "gtad",
+          "number": 9,
+          "title": "GTAD (GTA Driving)",
+          "text": "Refrain from driving recklessly on or off the road without a valid roleplay reason."
+        }
+      ]
+    },
+    {
+      "id": "banned-items",
+      "title": "Banned Items",
+      "shortTitle": "Banned items",
+      "introduction": [
+        "These items are restricted to whitelisted users, such as department members or supporters."
+      ],
+      "rules": [
+        {
+          "id": "banned-vehicles",
+          "title": "Banned Vehicles",
+          "items": [
+            "Kovac Heladera",
+            "Strugatti Ettore",
+            "Falcon Heritage",
+            "Falcon Heritage Track"
+          ]
+        },
+        {
+          "id": "banned-weapons",
+          "title": "Banned Weapons",
+          "items": [
+            "Remington MSR",
+            "Remington 700",
+            "M249"
+          ]
+        },
+        {
+          "id": "banned-teams",
+          "title": "Banned Teams",
+          "items": [
+            "SWAT"
+          ]
+        }
+      ]
+    }
+  ],
+  "contactRoutes": [
+    {
+      "id": "support",
+      "title": "Community support",
+      "text": "Questions, problems or something that needs a member of staff.",
+      "via": "Support ticket",
+      "action": "Open Discord",
+      "link": "https://discord.gg/qyA2uhaP5"
+    },
+    {
+      "id": "management",
+      "title": "Management tickets",
+      "text": "Staff fast passes and transfers, plus enquiries for the Media and Developer teams.",
+      "via": "Management Ticket, assistance channel",
+      "action": "Open Discord",
+      "link": "https://discord.gg/qyA2uhaP5"
+    },
+    {
+      "id": "partnerships",
+      "title": "Partnership enquiries",
+      "text": "The Partnership Team reviews offers and manages existing partnerships.",
+      "via": "Management Ticket",
+      "action": "See the team",
+      "link": "/teams#partnership"
+    },
+    {
+      "id": "departments",
+      "title": "Department enquiries",
+      "text": "Each department has its own representative and its own Discord server.",
+      "via": "Department Discord",
+      "action": "Choose a department",
+      "link": "/departments"
+    },
+    {
+      "id": "applications",
+      "title": "Application assistance",
+      "text": "For trouble applying, or if an application has not been read within two days.",
+      "via": "Support ticket",
+      "action": "Read the requirements",
+      "link": "/applications"
+    },
+    {
+      "id": "staff-concerns",
+      "title": "Concerns about staff",
+      "text": "Misconduct, favouritism or abuse of power goes to the Internal Intelligence Committee.",
+      "via": "Private message to Luna_Sakoda",
+      "action": "About the committee",
+      "link": "/teams#iic"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "sample-community-news",
+      "category": "Community News",
+      "date": "2026-12-20",
+      "author": "Sample author",
+      "featured": true,
+      "demo": true,
+      "title": "Sample story: the lead article sits here, with room for a two-line headline",
+      "summary": "A demonstration of the featured slot. The lead story takes the full width of the page and carries the largest photograph.",
+      "image": "intersection",
+      "imageAlt": "Dark pickup truck passing a stone building at a daytime intersection",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content. It shows how a lead story will look once the Media Team starts publishing, and nothing in it describes a real event or decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first paragraph is set larger than the rest so a reader can tell within a few seconds whether the article matters to them. Put the main fact here: what changed, when, and who it affects."
+        },
+        {
+          "type": "heading",
+          "text": "Headings break up longer stories"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most announcements will only need two or three paragraphs. For longer pieces, a heading every few paragraphs helps people find the part they came for."
+        },
+        {
+          "type": "image",
+          "image": "patrol",
+          "alt": "Police car at night with its red and blue light bar on",
+          "caption": "Photographs inside an article can carry a caption and a credit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Images inside the article run wider than the text, which suits widescreen screenshots taken in game."
+        },
+        {
+          "type": "quote",
+          "text": "A pull quote gives one important sentence some room.",
+          "cite": "Sample quotation"
+        },
+        {
+          "type": "paragraph",
+          "text": "End with what the reader should do next, such as a channel to visit or a form to complete."
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-department-update",
+      "category": "Department Updates",
+      "date": "2026-12-16",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample update: news from a department",
+      "summary": "How a short department update reads, with a list of changes.",
+      "image": "portico",
+      "imageAlt": "Illustration of a columned federal building lit from below",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content showing the format for a department update. No department has made this announcement."
+        },
+        {
+          "type": "heading",
+          "text": "Lists suit a set of changes"
+        },
+        {
+          "type": "list",
+          "items": [
+            "State each change in one line.",
+            "Put the most important change first.",
+            "Say when each change takes effect."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Close by naming the department representative, so members know who to ask."
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-staff-announcement",
+      "category": "Staff Announcements",
+      "date": "2026-12-12",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample announcement: a notice from the staff team",
+      "summary": "A plain notice with one clear point and no decoration.",
+      "image": "lightbar",
+      "imageAlt": "Illustration of a blue and red light bar close up",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content showing the format for a staff announcement. It does not describe a real staffing decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "Staff notices work best when they are short. Say what is changing and why, then link to the relevant regulation if there is one."
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-recruitment-notice",
+      "category": "Recruitment",
+      "date": "2026-12-08",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample notice: a team opens for recruitment",
+      "summary": "What a recruitment notice should include: the role, the requirements and the form.",
+      "image": "cityplan",
+      "imageAlt": "Illustration of a city street plan with a marked route",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content. For teams that are genuinely recruiting, use the Applications page."
+        },
+        {
+          "type": "heading",
+          "text": "What to include"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The team and what it does.",
+            "The rank or experience an applicant needs.",
+            "A link to the form, or the ticket type to open."
+          ]
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-event",
+      "category": "Events",
+      "date": "2026-12-04",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample event: a community session",
+      "summary": "An event listing with the date, the meeting point and who can attend.",
+      "image": "highway",
+      "imageAlt": "Illustration of light trails on a highway",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content. No event is scheduled."
+        },
+        {
+          "type": "paragraph",
+          "text": "An event story should open with the date and time, including the time zone, followed by where to meet and which departments are involved."
+        },
+        {
+          "type": "image",
+          "image": "skyline",
+          "alt": "Illustration of a city skyline with emergency lights at street level",
+          "caption": "Placeholder artwork."
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-development-update",
+      "category": "Development Updates",
+      "date": "2026-11-28",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample update: a change to community tools",
+      "summary": "A development note covering what was built and what it replaces.",
+      "image": "runway",
+      "imageAlt": "Illustration of runway lights leading to the horizon",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content. It does not describe work by the Developer Team."
+        },
+        {
+          "type": "paragraph",
+          "text": "Development updates should tell members what they can do now that they could not do before. Technical detail can follow for anyone who wants it."
+        }
+      ],
+      "department": ""
+    },
+    {
+      "slug": "sample-server-news",
+      "category": "Server News",
+      "date": "2026-12-18",
+      "author": "Sample author",
+      "demo": true,
+      "title": "Sample update: news from the server",
+      "summary": "Server news appears on the Server page as well as in the main news list.",
+      "image": "checkpoint",
+      "imageAlt": "Illustration of a border checkpoint at night",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "This is demonstration content. It does not describe a real change to the server."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use server news for anything that affects people while they are playing, such as a scheduled scene, a change to a restricted item or planned downtime."
+        }
+      ],
+      "department": ""
+    }
+  ],
+  "gallery": [
+    {
+      "id": "patrol",
+      "kind": "image",
+      "image": "patrol",
+      "alt": "Police car at night with its red and blue light bar on, a utility vehicle behind it",
+      "caption": "Light bars at a night-time intersection",
+      "categories": [
+        "Police Operations",
+        "Community Screenshots"
+      ],
+      "placeholder": false,
+      "homepage": true
+    },
+    {
+      "id": "highway",
+      "kind": "image",
+      "image": "highway",
+      "ratio": 1.35,
+      "alt": "Illustration of light trails on a highway",
+      "caption": "Highway at night",
+      "categories": [
+        "Community Events"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "nightroad",
+      "kind": "image",
+      "image": "nightroad",
+      "alt": "White and black staff team vehicle driving a tree-lined road at night",
+      "caption": "Staff team vehicle on a forest road",
+      "categories": [
+        "Community Screenshots"
+      ],
+      "placeholder": false,
+      "homepage": true
+    },
+    {
+      "id": "skyline",
+      "kind": "image",
+      "image": "skyline",
+      "ratio": 0.8,
+      "alt": "Illustration of a city skyline with emergency lights at street level",
+      "caption": "City skyline",
+      "categories": [
+        "Police Operations"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "engine",
+      "kind": "image",
+      "image": "engine",
+      "alt": "Fire engine moving through an intersection at night with headlights on",
+      "caption": "Fire engine under way",
+      "categories": [
+        "Fire & Rescue",
+        "Community Screenshots"
+      ],
+      "placeholder": false,
+      "homepage": true
+    },
+    {
+      "id": "reel",
+      "kind": "video",
+      "image": "lightbar",
+      "ratio": 1.7777777777777777,
+      "video": "video/demo-reel.mp4",
+      "alt": "Demonstration video reel made from the four supplied screenshots",
+      "caption": "Demonstration reel",
+      "categories": [
+        "Promotional Videos"
+      ],
+      "placeholder": true,
+      "homepage": true
+    },
+    {
+      "id": "coast",
+      "kind": "image",
+      "image": "coast",
+      "alt": "Illustration of landing craft approaching a coastline by moonlight",
+      "caption": "Amphibious landing",
+      "categories": [
+        "Military Operations",
+        "Department Operations"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "intersection",
+      "kind": "image",
+      "image": "intersection",
+      "alt": "Dark pickup truck passing a stone building at a daytime intersection",
+      "caption": "Passing Liberty Avenue",
+      "categories": [
+        "Community Screenshots"
+      ],
+      "placeholder": false,
+      "homepage": true
+    },
+    {
+      "id": "portico",
+      "kind": "image",
+      "image": "portico",
+      "ratio": 1.1,
+      "alt": "Illustration of a columned federal building lit from below",
+      "caption": "Federal building",
+      "categories": [
+        "Department Operations"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "bays",
+      "kind": "image",
+      "image": "bays",
+      "alt": "Illustration of a fire station with an engine leaving the centre bay",
+      "caption": "Station bays",
+      "categories": [
+        "Fire & Rescue"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "runway",
+      "kind": "image",
+      "image": "runway",
+      "alt": "Illustration of runway lights leading to the horizon",
+      "caption": "Runway lights",
+      "categories": [
+        "Military Operations"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "cityplan",
+      "kind": "image",
+      "image": "cityplan",
+      "ratio": 1,
+      "alt": "Illustration of a city street plan with a marked route",
+      "caption": "Route planning",
+      "categories": [
+        "Department Operations",
+        "Community Events"
+      ],
+      "placeholder": true
+    },
+    {
+      "id": "lightbar",
+      "kind": "image",
+      "image": "lightbar",
+      "ratio": 2.6,
+      "position": "50% 48%",
+      "alt": "Illustration of a blue and red light bar close up",
+      "caption": "Light bar detail",
+      "categories": [
+        "Police Operations"
+      ],
+      "placeholder": true
+    }
+  ]
+}

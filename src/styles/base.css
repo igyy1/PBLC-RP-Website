@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { background: var(--navy); -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header) + 24px); scrollbar-color: var(--slate-2) var(--ink); }
+body { font: 400 var(--step-0)/1.65 var(--body); color: var(--text); background: var(--navy); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--display); color: var(--white); font-weight: 650; font-stretch: 110%; line-height: 1.12; letter-spacing: -.015em; text-wrap: balance; }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); }
+h4 { font-size: 1rem; letter-spacing: 0; }
+p { text-wrap: pretty; }
+ul, ol { padding: 0; list-style: none; }
+dd { margin: 0; }
+img, video { display: block; max-width: 100%; }
+img { height: auto; object-fit: cover; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+dialog { color: inherit; border: 0; padding: 0; max-width: none; max-height: none; }
+:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
+#main:focus { outline: none; }
+::selection { background: var(--steel); color: var(--black); }
+mark { background: #dcc27a; color: var(--black); padding: 0 .1em; }
+.icon { flex: none; display: block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section--tight { padding-block: clamp(3rem, 6vw, 5.5rem) var(--section); }
+.section--raised { background: var(--ink); border-top: 1px solid var(--line); }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .75rem 2rem; margin-bottom: clamp(1.75rem, 3vw, 2.75rem); }
+.section-intro { max-width: 62ch; margin: -1rem 0 2.25rem; }
+.note { color: var(--muted); font-size: .9375rem; }
+.skip-link { position: fixed; z-index: 100; top: 12px; left: 12px; padding: .7rem 1.1rem; background: var(--white); color: var(--black); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }

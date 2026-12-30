@@ -1,0 +1,146 @@
+{
+  "patrol": {
+    "width": 1919,
+    "height": 905,
+    "widths": [
+      640,
+      1100,
+      1600,
+      1919
+    ]
+  },
+  "engine": {
+    "width": 1918,
+    "height": 917,
+    "widths": [
+      640,
+      1100,
+      1600,
+      1918
+    ]
+  },
+  "intersection": {
+    "width": 1915,
+    "height": 913,
+    "widths": [
+      640,
+      1100,
+      1600,
+      1915
+    ]
+  },
+  "nightroad": {
+    "width": 1600,
+    "height": 905,
+    "widths": [
+      640,
+      1100,
+      1600
+    ]
+  },
+  "logo": {
+    "width": 502,
+    "height": 497,
+    "widths": [
+      128,
+      256,
+      502
+    ]
+  },
+  "podium": {
+    "width": 1200,
+    "height": 825,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "checkpoint": {
+    "width": 1200,
+    "height": 825,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "lockdown": {
+    "width": 1200,
+    "height": 825,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "carmeet": {
+    "width": 1200,
+    "height": 825,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "portico": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "coast": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "cityplan": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "highway": {
+    "width": 1200,
+    "height": 675,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "bays": {
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "skyline": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "lightbar": {
+    "width": 1200,
+    "height": 571,
+    "widths": [
+      640,
+      1200
+    ]
+  },
+  "runway": {
+    "width": 1200,
+    "height": 750,
+    "widths": [
+      640,
+      1200
+    ]
+  }
+}

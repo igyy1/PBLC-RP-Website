@@ -1,0 +1,7 @@
+@layer tokens, base, components, pages, motion;
+@import './tokens.css' layer(tokens);
+@import './base.css' layer(base);
+@import './components.css' layer(components);
+@import './home.css' layer(pages);
+@import './pages.css' layer(pages);
+@import './motion.css' layer(motion);

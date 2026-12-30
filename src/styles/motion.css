@@ -1,0 +1,67 @@
+/* Every animation lives here, so reduced motion can switch all of them off in one place. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  .loader { display: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Loader: the emblem settles, then the panel lifts. */
+  .loader { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: var(--black); font-size: clamp(3rem, 9vw, 7rem); animation: loader-out .7s 1s var(--ease-in-out) both; }
+  .skip-loader .loader { display: none; }
+  .loader .logo { width: clamp(170px, 24vw, 240px); height: auto; animation: loader-logo .8s .1s var(--ease) both; }
+  @keyframes loader-out { to { clip-path: inset(0 0 100%); visibility: hidden; } }
+  @keyframes loader-logo { from { opacity: 0; transform: scale(.92); } }
+
+  /* Hero */
+  .hero__slide:is([data-active], [data-leaving]) img { animation: 12s linear both; }
+  .hero__slide--in img { animation-name: pan-in !important; } .hero__slide--out img { animation-name: pan-out !important; }
+  .hero__slide--left img { animation-name: pan-left !important; } .hero__slide--right img { animation-name: pan-right !important; }
+  @keyframes pan-in { from { transform: scale(1.02); } to { transform: scale(1.13); } }
+  @keyframes pan-out { from { transform: scale(1.14); } to { transform: scale(1.02); } }
+  @keyframes pan-left { from { transform: scale(1.1) translateX(2.5%); } to { transform: scale(1.1) translateX(-2.5%); } }
+  @keyframes pan-right { from { transform: scale(1.1) translateX(-2.5%); } to { transform: scale(1.1) translateX(2.5%); } }
+  .hero__tab[aria-pressed='true'][data-playing] .hero__tab-bar span { animation: fill 7s linear both; }
+  @keyframes fill { from { transform: scaleX(0); } }
+  .js .members, .js .hero__mark, .js .hero__row > *, .js .hero__foot { animation: rise 1s calc(var(--start, 1.15s) + var(--i, 0) * 110ms) var(--ease) both; }
+  .js.skip-loader .hero { --start: .1s; }
+  .hero__row > :first-child { --i: 1; } .hero__row > :last-child { --i: 2; } .hero__foot { --i: 3; }
+  @keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+
+  /* Page mastheads */
+  .js .page-header .wrap > *, .js .media-header .wrap > *, .js .front__inner > *, .js .article__header > * { animation: rise .8s calc(var(--i, 0) * 90ms) var(--ease) both; }
+  .wrap > :nth-child(2) { --i: 1; } .wrap > :nth-child(3) { --i: 2; } .wrap > :nth-child(4) { --i: 3; }
+  .page-header--rosette .page-header__texture { animation: turn 240s linear infinite; }
+  @keyframes turn { to { transform: rotate(1turn); } }
+  .page-header--ribbon .page-header__texture { animation: drift 40s ease-in-out infinite alternate; }
+  @keyframes drift { to { transform: translateX(-6%); } }
+  .media-header__image img { animation: pan-out 14s var(--ease) both; }
+
+  /* Reveal on scroll. Hidden only when JavaScript is available to show it again. */
+  .js [data-reveal] { opacity: 0; transform: translateY(26px); }
+  .js [data-reveal][data-in] { opacity: 1; transform: none; transition: opacity .8s var(--delay) var(--ease), transform .8s var(--delay) var(--ease); }
+
+  /* Parallax, where scroll-driven animation is supported. */
+  @supports (animation-timeline: view()) {
+    .parallax img { animation: parallax linear both; animation-timeline: view(); }
+    @keyframes parallax { from { transform: translateY(-7%); } to { transform: translateY(7%); } }
+  }
+
+  /* Overlays */
+  .drawer[open] .drawer__panel { animation: slide-in .5s var(--ease); }
+  .drawer[open]::backdrop, .lightbox[open] { animation: fade .3s; }
+  .drawer[open] li { animation: rise .5s calc(60ms + var(--n, 0) * 30ms) var(--ease) both; }
+  .drawer li:nth-child(2) { --n: 1; } .drawer li:nth-child(3) { --n: 2; } .drawer li:nth-child(4) { --n: 3; } .drawer li:nth-child(5) { --n: 4; } .drawer li:nth-child(6) { --n: 5; } .drawer li:nth-child(7) { --n: 6; } .drawer li:nth-child(8) { --n: 7; } .drawer li:nth-child(9) { --n: 8; }
+  @keyframes slide-in { from { transform: translateX(100%); } }
+  @keyframes fade { from { opacity: 0; } }
+  .lightbox__stage > * { animation: settle .45s var(--ease); }
+  @keyframes settle { from { opacity: 0; transform: scale(.97); } }
+  .toast { animation: rise .4s var(--ease), fade-out .3s 3.3s both; }
+  @keyframes fade-out { to { opacity: 0; } }
+
+  /* Page transitions */
+  ::view-transition-group(*) { animation-duration: .45s; animation-timing-function: var(--ease); }
+  ::view-transition-old(root) { animation: fade-out .18s both; }
+  ::view-transition-new(root) { animation: page-in .45s .08s var(--ease) both; }
+  ::view-transition-group(site-header) { z-index: 10; }
+  @keyframes page-in { from { opacity: 0; transform: translateY(18px); } }
+}
